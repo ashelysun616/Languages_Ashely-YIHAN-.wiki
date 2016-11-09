@@ -1,4 +1,6 @@
 **Dream catcher**
+
+
 My final project idea and theme are around dream catcher.When you are in your dream, it is hard to control the trend of dream. But dream catcher use web get catch up and filter out all bad dreams, only allow good thoughts to enter our mind. Once the sun rises, all bad dreams just disappear. So when wake up you can just remember the positive part. People interactive with dream catcher which was composed of color light lines to make a web, touch different color line have different effect and influence their own dream. Also their choice will change animation or story on the screen.
 The media is interactive sculpture.
 It looks like a real dream catcher but the inside web and decorate will be made from LED strip.Thus this dream catcher will be colorful and changeable.Also audience need to put on one gloves to touch.Use the computer screen for play story and sounds. 

@@ -22,8 +22,7 @@ Timeline
 
 11.12-11.16 Sensor functions test and handwork
 
-11.17-11.30 Arduino connection test
-
+11.17-11.30 Arduino connection test/
             Processing visual
 
 12.1-12.6   Final test and refine

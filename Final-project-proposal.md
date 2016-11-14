@@ -17,9 +17,15 @@ I need to search some dream story for inspire me to write my project story line.
 
 Timeline
 11.9-11.16  Project story structure
+
 11.11       Buy all the sensor
+
 11.12-11.16 Sensor functions test and handwork
+
 11.17-11.30 Arduino connection test
+
             Processing visual
+
 12.1-12.6   Final test and refine
+
 12.7 final  Exhibition

@@ -12,3 +12,14 @@ I am going to use Processing combine with Arduino.Use color detect sensor to ach
 I have already know some basic language about arduino and processing and use processing create some story or visual effects. Also I know how to connect sensor with arduino and how to use arduino communicate with processing.
 
 I need to search some dream story for inspire me to write my project story line. Also I need to figure out how to use processing draw a dream catcher just like my handwork and how to use the color sensor ,LED strip connect with my processing.
+
+
+
+Timeline
+11.9-11.16  Project story structure
+11.11       Buy all the sensor
+11.12-11.16 Sensor functions test and handwork
+11.17-11.30 Arduino connection test
+            Processing visual
+12.1-12.6   Final test and refine
+12.7 final  Exhibition

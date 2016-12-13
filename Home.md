@@ -1,3 +1,3 @@
 Welcome to the Languages_Ashely-YIHAN- wiki!
-#1 Show review
-#2 Show review
+[Art Show Review 1](https://github.com/ashelysun616/Languages_Ashely-YIHAN-/wiki/Art-Show-Review)
+

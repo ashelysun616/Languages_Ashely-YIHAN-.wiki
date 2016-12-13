@@ -1,4 +1,4 @@
-## **Art Show Review 1**
+# ## **Art Show Review 1**
 
 I went to see some art shows were mentioned in class, featuring code-driven art and design. After the visit, I define them as three kinds of interaction: interactive behavior, interactive space and visual interactive, correspond to different exhibition.
 

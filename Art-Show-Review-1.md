@@ -1,3 +1,5 @@
+## **Art Show Review 1**
+
 I went to see some art shows were mentioned in class, featuring code-driven art and design. After the visit, I define them as three kinds of interaction: interactive behavior, interactive space and visual interactive, correspond to different exhibition.
 
 First one is ‘Take me (I’m Yours)”, the interactive behavior exhibition at Jewish Museum, made by 42 international and inter-generational artists. I can clearly understand the theme of this work when I was at the door. There are a lot of plastic bags for visitor in order to take home something they see and want except booths. I really took a lot of things because everything for me is novel and attractive. Encourage visitors to participate, touch, and take home work is completely different from other interactive work. In my point of view, direct interaction is more original and nature. At the mean time, compare to the traditional ways, “Take me” can let people remember more details for an even longer time, when they have some souvenirs about the artist's works.

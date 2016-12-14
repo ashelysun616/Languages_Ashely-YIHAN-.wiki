@@ -13,3 +13,9 @@ People can use handheld device touch each color.Follow screen instruction to cho
 
 ### Video & Images
 [Video](https://youtu.be/gzBaY2LVBMc)
+
+![](https://www.pinterest.com/pin/711005859890957694/)
+![](https://www.pinterest.com/pin/711005859890957705/)
+![](https://www.pinterest.com/pin/711005859890957697/)
+![Handheld](https://www.pinterest.com/pin/711005859890957701/)
+![](https://www.pinterest.com/pin/711005859890957699/)

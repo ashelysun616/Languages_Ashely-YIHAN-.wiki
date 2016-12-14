@@ -20,3 +20,4 @@ People can use handheld device touch each color.Follow screen instruction to cho
 [Images](https://www.pinterest.com/ashely616/dreamcatcher/)
 
 ### Evaluation
+In our final exhibition class, when someone play the dreamcatcher, the visual part as my expect, but it have some issues and some technical problem make them feel confused. After the class, I keep working with my dreamcatcher and revise the problems I meet.Finally,it works well and I put the sensor into a handheld device instead of a gloves.I try my best to combine the processing part and Arduino part. In the future, I want to think more about the story and how to install the physical dreamcatcher to make this project much more better.

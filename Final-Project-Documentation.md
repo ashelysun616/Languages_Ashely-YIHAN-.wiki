@@ -6,3 +6,7 @@ _**Dreamcatcher**_ is a interactive installation.This idea and theme are around 
 People can use handheld device touch each color.Follow screen instruction to choose different color will have different effect and influence their own dream shown on the screen.Their choice will change story line and to the different endings. 
 
 
+### Code
+[Final_dreamcatcher_Processing](https://github.com/ashelysun616/Languages_Ashely-YIHAN-/tree/master/Final_dreamcatcher_pro)
+
+[Final_dreamcatcher_Arduino](https://github.com/ashelysun616/Languages_Ashely-YIHAN-/tree/master/Final_dreamcatcher_ard)
